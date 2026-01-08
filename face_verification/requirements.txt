@@ -1,0 +1,32 @@
+# ============================================
+# PYTHON DEPENDENCIES FOR FACE VERIFICATION
+# ============================================
+# Install using: pip install -r requirements.txt
+
+# Build tools (required first)
+setuptools>=65.0.0
+wheel>=0.40.0
+
+# Web Framework
+Flask>=3.0.0
+flask-cors>=4.0.0
+
+# Face Recognition (built on dlib)
+face-recognition>=1.3.0
+
+# Computer Vision
+opencv-python>=4.8.0
+
+# Numerical Operations (updated for Python 3.14 compatibility)
+numpy>=1.26.0
+
+# Database
+mysql-connector-python>=8.2.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Note: face-recognition requires dlib, which may need additional setup
+# On Windows: pip install dlib (may require Visual C++ Build Tools)
+# On Linux/Mac: Usually installs automatically
+
